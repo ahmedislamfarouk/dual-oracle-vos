@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper."
-title: "A dual-oracle protocol separates detection quality from detection timing in annotation-free video object segmentation"
+title: "Oracle decomposition separates detection, timing, and selection errors in annotation-free video object segmentation"
 type: software
 license: MIT
 repository-code: "https://github.com/ahmedislamfarouk/dual-oracle-vos"

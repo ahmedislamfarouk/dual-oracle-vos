@@ -1,16 +1,17 @@
-# A Dual-Oracle Protocol for Annotation-Free Video Object Segmentation
+# Oracle Decomposition for Annotation-Free Video Object Segmentation
 
-Code and per-video results for **"A dual-oracle protocol separates detection quality from detection timing in annotation-free video object segmentation"** by Ahmed Islam (Alamein International University).
+Code and per-video results for **"Oracle decomposition separates detection, timing, and selection errors in annotation-free video object segmentation"** by Ahmed Islam (Alamein International University).
 
 An annotation-free video object segmentation pipeline can be built from frozen public models: a
 class-agnostic detector proposes objects on a reference frame and a promptable segmenter propagates
-them. Such a pipeline loses accuracy when the detector is wrong or when it is asked at the wrong moment,
-and an ordinary ablation cannot separate the two. This repository implements a **dual-oracle protocol**
-that does:
+them. Such a pipeline loses accuracy when the detector is wrong, when it is asked at the wrong moment,
+or when commitment fails to prune false-positive tracks. This repository implements a **three-oracle decomposition**
+that separates all three failure modes:
 
 - **O1, detection oracle:** ground-truth boxes at the reference frame, real timing.
 - **O4, timing oracle:** the real detector, with each object seeded at the frame where the detector's box
   overlaps it best.
+- **$O_{\mathrm{sel}}$, selection oracle:** retains only the $\min(n_{\mathrm{committed}}, G)$ Hungarian-matched tracks from each arm's committed pool, isolating track selection from detection and timing under precision-aware Track-F1.
 
 Both oracles use the pipeline's own propagation and ground-truth-free commitment, so they are reference
 points for one failure mode each rather than formal upper bounds.
@@ -72,6 +73,7 @@ The full set of 123 tests, with confidence intervals, is listed in the paper's s
 | `dovos/`, `scripts/` | Clean re-implementation used for the pre-registered runs (`run_qrd.py`, `run_seeding.py`) |
 | `prereg/` | Pre-registration plan, amendments, video lists and run harnesses |
 | `results/prereg/`, `analysis/prereg/` | Per-video results and analysis of the pre-registered runs |
+| `results/three_oracle_followup/`, `analysis/analyze_three_oracle_followup.py` | Open-world OWLv2 (`--detector owlv2`), full DAVIS-2017 three-oracle Track-F1, and out-of-sample label-free track selection (`--save-tracks`, `--save-per-object-top20`) |
 
 ## Installation
 
@@ -96,9 +98,10 @@ identifier order.
 Re-run the statistics from the archived per-video results (no GPU needed):
 
 ```bash
-python analysis/analyze_x3.py      # dual-oracle, frame choice x seed count, non-overlapping re-scores
-python analysis/analyze_x2.py      # admission sweep and multi-seed oracle
-python analysis/label_budget.py    # how many labelled videos the deployment decision needs
+python analysis/analyze_x3.py                      # dual-oracle, frame choice x seed count, non-overlapping re-scores
+python analysis/analyze_x2.py                      # admission sweep and multi-seed oracle
+python analysis/label_budget.py                    # how many labelled videos the deployment decision needs
+python analysis/analyze_three_oracle_followup.py   # OWLv2 open-world, DAVIS-2017 Track-F1, and out-of-sample label-free selection
 ```
 
 Re-run an arm from scratch (one GPU), for example QRD and the timing oracle on capped MOSE:
@@ -119,8 +122,8 @@ running them.
 ## Citation
 
 ```bibtex
-@misc{islam2026dualoracle,
-  title  = {A dual-oracle protocol separates detection quality from detection timing in annotation-free video object segmentation},
+@misc{islam2026oracledecomp,
+  title  = {Oracle decomposition separates detection, timing, and selection errors in annotation-free video object segmentation},
   author = {Islam, Ahmed},
   year   = {2026},
   note   = {Manuscript under review}

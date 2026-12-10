@@ -1,0 +1,57 @@
+{
+ "config": {
+  "root": "/kaggle/input/notebooks/dynamicplays/dovos-mose-data2/mose/train",
+  "out": "/kaggle/working/out/owlv2_mose_o4b3_rest_s0.json",
+  "max_frames": 60,
+  "spread": false,
+  "video_list": "/tmp/owlv2_o4b3_rest.txt",
+  "max_videos": 0,
+  "shard": 0,
+  "num_shards": 2,
+  "checkpoint_dir": "/tmp/ckpt",
+  "sam2_size": "large",
+  "objectness": 0.2,
+  "detector": "owlv2",
+  "device": "cuda",
+  "threads": 2,
+  "seeding": "o4",
+  "seeds": 3,
+  "frames": "best",
+  "random_seed": 0,
+  "cover_max": 0.5,
+  "tiou_stride": 1
+ },
+ "per_video": {
+  "277ad883": {
+   "o4": {
+    "jf": 0.6768,
+    "pool_jf": 0.7213,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 9,
+    "n_committed": 3,
+    "jf_nonoverlap": 0.636,
+    "jf_nonoverlap_top20": 0.636
+   },
+   "n_seeds": 9,
+   "n_objects": 3,
+   "n_frames": 30,
+   "seconds": 234.3
+  }
+ },
+ "skipped": {},
+ "summary": {
+  "n_videos": 1,
+  "o4": {
+   "jf": 0.6768,
+   "pool_jf": 0.7213,
+   "precision": 1.0,
+   "recall": 1.0,
+   "n_tracks": 9.0,
+   "n_committed": 3.0,
+   "jf_nonoverlap": 0.636,
+   "jf_nonoverlap_top20": 0.636
+  }
+ },
+ "complete": true
+}

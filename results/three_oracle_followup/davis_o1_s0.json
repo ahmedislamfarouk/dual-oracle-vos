@@ -1,0 +1,281 @@
+{
+ "config": {
+  "root": "/tmp/davis",
+  "out": "/kaggle/working/out/davis_o1_s0.json",
+  "max_frames": 0,
+  "spread": false,
+  "video_list": "/tmp/davis_val.txt",
+  "max_videos": 0,
+  "shard": 0,
+  "num_shards": 2,
+  "checkpoint_dir": "/tmp/ckpt",
+  "sam2_size": "large",
+  "objectness": 0.05,
+  "detector": "detr",
+  "device": "cuda",
+  "threads": 2,
+  "seeding": "o1",
+  "seeds": 1,
+  "frames": "best",
+  "random_seed": 0,
+  "cover_max": 0.5,
+  "tiou_stride": 1
+ },
+ "per_video": {
+  "bike-packing": {
+   "o1": {
+    "jf": 0.8601,
+    "pool_jf": 0.8601,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 2,
+    "n_committed": 2,
+    "jf_nonoverlap": 0.8604,
+    "jf_nonoverlap_top20": 0.8604
+   },
+   "n_seeds": 2,
+   "n_objects": 2,
+   "n_frames": 69,
+   "seconds": 177.2
+  },
+  "bmx-trees": {
+   "o1": {
+    "jf": 0.7493,
+    "pool_jf": 0.7493,
+    "precision": 0.5,
+    "recall": 0.5,
+    "n_tracks": 2,
+    "n_committed": 2,
+    "jf_nonoverlap": 0.7494,
+    "jf_nonoverlap_top20": 0.7494
+   },
+   "n_seeds": 2,
+   "n_objects": 2,
+   "n_frames": 80,
+   "seconds": 225.2
+  },
+  "camel": {
+   "o1": {
+    "jf": 0.9684,
+    "pool_jf": 0.9684,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 1,
+    "n_committed": 1,
+    "jf_nonoverlap": 0.9684,
+    "jf_nonoverlap_top20": 0.9684
+   },
+   "n_seeds": 1,
+   "n_objects": 1,
+   "n_frames": 90,
+   "seconds": 148.9
+  },
+  "car-shadow": {
+   "o1": {
+    "jf": 0.9617,
+    "pool_jf": 0.9617,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 1,
+    "n_committed": 1,
+    "jf_nonoverlap": 0.9617,
+    "jf_nonoverlap_top20": 0.9617
+   },
+   "n_seeds": 1,
+   "n_objects": 1,
+   "n_frames": 40,
+   "seconds": 65.9
+  },
+  "dance-twirl": {
+   "o1": {
+    "jf": 0.9271,
+    "pool_jf": 0.9271,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 1,
+    "n_committed": 1,
+    "jf_nonoverlap": 0.9271,
+    "jf_nonoverlap_top20": 0.9271
+   },
+   "n_seeds": 1,
+   "n_objects": 1,
+   "n_frames": 90,
+   "seconds": 149.2
+  },
+  "dogs-jump": {
+   "o1": {
+    "jf": 0.9425,
+    "pool_jf": 0.9425,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 3,
+    "n_committed": 3,
+    "jf_nonoverlap": 0.9425,
+    "jf_nonoverlap_top20": 0.9425
+   },
+   "n_seeds": 3,
+   "n_objects": 3,
+   "n_frames": 66,
+   "seconds": 264.6
+  },
+  "drift-straight": {
+   "o1": {
+    "jf": 0.9485,
+    "pool_jf": 0.9485,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 1,
+    "n_committed": 1,
+    "jf_nonoverlap": 0.9485,
+    "jf_nonoverlap_top20": 0.9485
+   },
+   "n_seeds": 1,
+   "n_objects": 1,
+   "n_frames": 50,
+   "seconds": 83.8
+  },
+  "gold-fish": {
+   "o1": {
+    "jf": 0.9312,
+    "pool_jf": 0.9312,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 5,
+    "n_committed": 5,
+    "jf_nonoverlap": 0.9318,
+    "jf_nonoverlap_top20": 0.9318
+   },
+   "n_seeds": 5,
+   "n_objects": 5,
+   "n_frames": 78,
+   "seconds": 501.1
+  },
+  "india": {
+   "o1": {
+    "jf": 0.7454,
+    "pool_jf": 0.7454,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 3,
+    "n_committed": 3,
+    "jf_nonoverlap": 0.7454,
+    "jf_nonoverlap_top20": 0.7454
+   },
+   "n_seeds": 3,
+   "n_objects": 3,
+   "n_frames": 81,
+   "seconds": 327.1
+  },
+  "kite-surf": {
+   "o1": {
+    "jf": 0.6159,
+    "pool_jf": 0.6159,
+    "precision": 0.6667,
+    "recall": 0.6667,
+    "n_tracks": 3,
+    "n_committed": 3,
+    "jf_nonoverlap": 0.6153,
+    "jf_nonoverlap_top20": 0.6153
+   },
+   "n_seeds": 3,
+   "n_objects": 3,
+   "n_frames": 50,
+   "seconds": 197.0
+  },
+  "libby": {
+   "o1": {
+    "jf": 0.9295,
+    "pool_jf": 0.9295,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 1,
+    "n_committed": 1,
+    "jf_nonoverlap": 0.9295,
+    "jf_nonoverlap_top20": 0.9295
+   },
+   "n_seeds": 1,
+   "n_objects": 1,
+   "n_frames": 49,
+   "seconds": 82.6
+  },
+  "mbike-trick": {
+   "o1": {
+    "jf": 0.8903,
+    "pool_jf": 0.8903,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 2,
+    "n_committed": 2,
+    "jf_nonoverlap": 0.8914,
+    "jf_nonoverlap_top20": 0.8914
+   },
+   "n_seeds": 2,
+   "n_objects": 2,
+   "n_frames": 79,
+   "seconds": 220.3
+  },
+  "paragliding-launch": {
+   "o1": {
+    "jf": 0.4716,
+    "pool_jf": 0.4687,
+    "precision": 0.3333,
+    "recall": 0.3333,
+    "n_tracks": 3,
+    "n_committed": 3,
+    "jf_nonoverlap": 0.2937,
+    "jf_nonoverlap_top20": 0.2937
+   },
+   "n_seeds": 3,
+   "n_objects": 3,
+   "n_frames": 80,
+   "seconds": 340.0
+  },
+  "pigs": {
+   "o1": {
+    "jf": 0.924,
+    "pool_jf": 0.924,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 3,
+    "n_committed": 3,
+    "jf_nonoverlap": 0.9109,
+    "jf_nonoverlap_top20": 0.9109
+   },
+   "n_seeds": 3,
+   "n_objects": 3,
+   "n_frames": 79,
+   "seconds": 312.4
+  },
+  "shooting": {
+   "o1": {
+    "jf": 0.8698,
+    "pool_jf": 0.8698,
+    "precision": 1.0,
+    "recall": 1.0,
+    "n_tracks": 3,
+    "n_committed": 3,
+    "jf_nonoverlap": 0.8825,
+    "jf_nonoverlap_top20": 0.8825
+   },
+   "n_seeds": 3,
+   "n_objects": 3,
+   "n_frames": 40,
+   "seconds": 156.0
+  }
+ },
+ "skipped": {},
+ "summary": {
+  "n_videos": 15,
+  "o1": {
+   "jf": 0.8490199999999999,
+   "pool_jf": 0.8488266666666665,
+   "precision": 0.9,
+   "recall": 0.9,
+   "n_tracks": 2.2666666666666666,
+   "n_committed": 2.2666666666666666,
+   "jf_nonoverlap": 0.8372333333333333,
+   "jf_nonoverlap_top20": 0.8372333333333333
+  }
+ },
+ "complete": true
+}

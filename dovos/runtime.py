@@ -35,7 +35,7 @@ def common_parser(description: str) -> argparse.ArgumentParser:
     p.add_argument("--checkpoint-dir", default="checkpoints", help="directory with SAM 2.1 checkpoints")
     p.add_argument("--sam2-size", default="large", choices=["small", "base", "large"])
     p.add_argument("--objectness", type=float, default=0.05, help="DETR objectness floor")
-    p.add_argument("--detector", default="detr", choices=["detr", "maskrcnn"])
+    p.add_argument("--detector", default="detr", choices=["detr", "maskrcnn", "owlv2"])
     p.add_argument("--device", default="cuda")
     p.add_argument("--threads", type=int, default=2)
     return p
