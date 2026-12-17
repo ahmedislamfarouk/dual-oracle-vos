@@ -1,6 +1,6 @@
 # Oracle Decomposition for Annotation-Free Video Object Segmentation
 
-Code and per-video results for **"Oracle decomposition separates detection, timing, and selection errors in annotation-free video object segmentation"** by Ahmed Islam (Alamein International University).
+Code and per-video results for **"Oracle decomposition separates detection, timing, and selection errors in annotation-free video object segmentation"** by Ahmed Islam and Youssef Rezk (Alamein International University).
 
 An annotation-free video object segmentation pipeline can be built from frozen public models: a
 class-agnostic detector proposes objects on a reference frame and a promptable segmenter propagates
@@ -124,7 +124,7 @@ running them.
 ```bibtex
 @misc{islam2026oracledecomp,
   title  = {Oracle decomposition separates detection, timing, and selection errors in annotation-free video object segmentation},
-  author = {Islam, Ahmed},
+  author = {Islam, Ahmed and Rezk, Youssef},
   year   = {2026},
   note   = {Manuscript under review}
 }
